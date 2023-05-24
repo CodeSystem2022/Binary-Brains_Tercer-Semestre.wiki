@@ -13,3 +13,10 @@ Welcome to the Binary-Brains_Tercer-Semestre wiki!
 * Sobreescritura
 * Registros con PostreSQL y Python
 * Objetos Parte 2
+## Integrantes del Equipo
+* Tamara Piccini
+* Liscio Natalia
+* Riddick Carolina
+* Sandrea Mauricio
+* Molina Guillermo
+* Serezo Luciana
