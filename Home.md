@@ -20,3 +20,7 @@ Welcome to the Binary-Brains_Tercer-Semestre wiki!
 * Sandrea Mauricio
 * Molina Guillermo
 * Serezo Luciana
+## Lenguaje de Programacion empleados
+* Python
+* Java
+* JavaScript
