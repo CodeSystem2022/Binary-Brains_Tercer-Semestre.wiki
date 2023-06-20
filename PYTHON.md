@@ -1,6 +1,6 @@
 # Aquí detalláremos lo aprendido en Python
 
-Clase 1
+### ****Clase 1
 En esta clase, se abordó el manejo de errores y excepciones en Python. Se exploraron conceptos como la captura de excepciones, el procesamiento de excepciones, el uso de bloques else y finally, y la creación de clases de excepción personalizadas.
 
 Clase 2
