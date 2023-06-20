@@ -5,7 +5,7 @@
 * Se exploraron conceptos como la captura de excepciones.
 * El procesamiento de excepciones, el uso de bloques else y finally y la creación de clases de excepción personalizadas.
 
-## **** Clase 2****
+## ****Clase 2****
 * En esta clase, se introdujo el manejo de archivos en Python. 
 * Se cubrieron temas como la especificación del juego de caracteres de un archivo de texto
 * La lectura de archivos, el uso de la declaración with y el contexto Manager
