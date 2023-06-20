@@ -1,6 +1,6 @@
 # Aquí detalláremos lo aprendido en Python
 
-# ****Clase 1: Manejo de errores o excepciones****
+# __****Clase 1: Manejo de errores o excepciones****__
 
 En esta clase, se abordaron los fundamentos del manejo de errores o excepciones en Python. Los temas vistos incluyen:
 
@@ -25,7 +25,7 @@ Se mostró cómo crear clases de excepción personalizadas para casos específic
 Con esta clase, adquirimos conocimientos fundamentales para el manejo de errores y excepciones en Python, lo que nos permitira desarrollar programas más robustos y manejar situaciones inesperadas de manera adecuada.
 
 
-# ****Clase 2: Manejo de archivos****
+# __****Clase 2: Manejo de archivos****__
 
 En la segunda clase, se exploraron los conceptos relacionados con el manejo de archivos en Python. Los temas vistos incluyen:
 
