@@ -48,3 +48,54 @@ Se introdujo el uso del contexto Manager y la declaración "with" al trabajar co
 Se profundizó en el uso del contexto Manager con archivos, mostrando ejemplos prácticos y cómo esta técnica simplifica el manejo de recursos.
 
 Con esta clase, los estudiantes adquirieron las habilidades necesarias para leer y escribir archivos en Python de manera efectiva, garantizando una gestión adecuada de los recursos y la integridad de los datos.
+
+## __****Clase 3: Catálogo de películas****__
+
+En esta clase, se construyó un catálogo de películas utilizando programación orientada a objetos en Python. Los temas vistos incluyen:
+
+1.1 Laboratorio final: Catálogo de películas:
+Se presentó el proyecto final de la clase, que consiste en crear un catálogo de películas utilizando clases y objetos en Python.
+
+1.2 Creación de la clase: Película:
+Se enseñó cómo crear la clase "Película" con atributos como título, género y año. También se exploró la implementación de métodos para acceder y modificar estos atributos.
+
+1.3 Creación de la clase: catalogo_peliculas:
+Se mostró cómo crear la clase "catalogo_peliculas" que contendrá una lista de objetos de la clase "Película". Se implementaron métodos para agregar películas, mostrar el catálogo y buscar películas por título.
+
+1.4 Creación de: test_catalogo_peliculas:
+Se explicó la importancia de realizar pruebas unitarias en el código y cómo crear un módulo de pruebas para la clase "catalogo_peliculas".
+
+1.5 Comenzamos con las pruebas ingresando las otras clases, parte 1:
+Se realizaron pruebas unitarias para verificar el funcionamiento correcto de los métodos implementados en la clase "catalogo_peliculas".
+
+1.6 Comenzamos con las pruebas ingresando las otras clases, parte 2:
+Se continuaron realizando pruebas unitarias para validar el comportamiento esperado de los métodos en la clase "catalogo_peliculas".
+
+Con esta clase, los estudiantes aprendieron a utilizar la programación orientada a objetos para construir un catálogo de películas funcional en Python, lo cual les permitirá aplicar estos conceptos en proyectos futuros.
+
+Clase 4: Interacción con PostgreSQL
+
+En la cuarta clase, se exploró la interacción con la base de datos PostgreSQL utilizando Python. Los temas vistos incluyen:
+
+1.1 Instalación de PostgreSQL en Windows, investigar la instalación en otros sistemas:
+Se proporcionaron instrucciones para instalar PostgreSQL en el sistema operativo Windows, y se alentó a los estudiantes a investigar cómo instalarlo en otros sistemas operativos.
+
+1.2 Creamos una base de datos llamada prueba_bd y cargamos una tabla con sus columnas:
+Se explicó cómo crear una base de datos en PostgreSQL y cómo diseñar una tabla con columnas adecuadas para almacenar los datos necesarios.
+
+1.3 Consultas con código Query en PostgreSQL Parte 1:
+Se enseñó cómo realizar consultas en PostgreSQL utilizando código SQL y cómo ejecutar estas consultas desde Python.
+
+1.4 Consultas con código Query en PostgreSQL Parte 2:
+Se profundizó en las consultas SQL en PostgreSQL, mostrando ejemplos prácticos de consultas más complejas y cómo procesar los resultados en Python.
+
+1.5 Instalación del módulo PostgreSQL en PyCharm:
+Se mostró cómo instalar y configurar el módulo psycopg2 en PyCharm para facilitar la interacción con PostgreSQL desde el entorno de desarrollo.
+
+1.6 Conexión hacia la base de datos en Python con el método fetchall():
+Se explicó cómo establecer una conexión con la base de datos PostgreSQL desde Python utilizando el módulo psycopg2 y cómo ejecutar consultas utilizando el método fetchall() para obtener los resultados.
+
+1.7 Cerramos la conexión y la consulta:
+Se enseñó la importancia de cerrar adecuadamente la conexión con la base de datos y cómo liberar los recursos utilizados.
+
+Con esta clase, los estudiantes adquirieron los conocimientos necesarios para interactuar con la base de datos PostgreSQL desde Python, permitiéndoles desarrollar aplicaciones que utilicen datos almacenados en una base de datos relacional.
