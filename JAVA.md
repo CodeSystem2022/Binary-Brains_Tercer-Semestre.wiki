@@ -62,7 +62,7 @@
 
 ## Clase 12
 
-- **La clase se divide en varias secciones que abarcan la creación de la clase entidad Estudiante, el listado de estudiantes con la clase EstudianteDAO, pruebas y solución de errores de conexión, la creación del método buscarEstudiantePorId() en PersonaDAO, pruebas del método buscarEstudiantePorId(), el método agregarEstudiante() con sus pruebas, el método modificarEstudiante() y las pruebas correspondientes. A continuación, se resumen brevemente cada sección:
+- La clase se divide en varias secciones que abarcan la creación de la clase entidad Estudiante, el listado de estudiantes con la clase EstudianteDAO, pruebas y solución de errores de conexión, la creación del método buscarEstudiantePorId() en PersonaDAO, pruebas del método buscarEstudiantePorId(), el método agregarEstudiante() con sus pruebas, el método modificarEstudiante() y las pruebas correspondientes. A continuación, se resumen brevemente cada sección:
 
 - Creación de la Clase entidad Estudiante: Video que muestra la creación de la clase entidad Estudiante. Listado de estudiantes con la Clase EstudianteDAO: Cuatro partes de un video que explican el listado de estudiantes utilizando la clase EstudianteDAO.
 - Comenzamos con las pruebas del método listarEstudiantes(): Solución de algunos errores de conexión durante las pruebas del método listarEstudiantes(). Creación del método buscarEstudiantePorId() en PersonaDAO: Video que muestra la creación del método buscarEstudiantePorId() en la clase PersonaDAO.
