@@ -49,3 +49,7 @@
 ## ****Clase 10****
 * En la última clase, se exploró el concepto de pool de conexiones y su implementación en Python con PostgreSQL. 
 * Se mostró cómo obtener y utilizar conexiones del pool para interactuar eficientemente con la base de datos.
+
+## ****Clase 11****
+* En esta clase se vio: Método liberarConexion(): Método para liberar una conexión establecida. Método cerrarConexiones(): Método para cerrar todas las conexiones. Creación de la clase CursorDelPool: Dos partes de un video explicando la creación de la clase CursorDelPool.
+* Se realizaron las pruebas del CursorDelPool: Dos partes de un video mostrando las pruebas realizadas en la clase CursorDelPool. Pruebas de personaDAO: Dos partes de un video mostrando las pruebas realizadas en la clase personaDAO.
