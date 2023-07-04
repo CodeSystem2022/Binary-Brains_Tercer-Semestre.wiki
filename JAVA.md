@@ -54,20 +54,20 @@
 
 ## Clase 11
 
-**La clase se divide en varias secciones que abarcan la instalación de MySQL, diferentes consultas en MySQL, la sincronización con Maven y la adición de dependencias, y la creación de la clase Conexión. A continuación, se resumen brevemente cada sección:
-**Instalación MySQL: Video que muestra el proceso de instalación de MySQL.
-**Diferentes Querys en MySQL: Dos partes de un video que muestran diferentes consultas en MySQL.
-**Sincronizamos con Maven y agregamos la dependencia: Dos partes de un video que explican cómo sincronizar con Maven y agregar una dependencia.
-**Creamos la Clase Conexión: Dos partes de un video que muestran la creación de la clase Conexión.
+-La clase se divide en varias secciones que abarcan la instalación de MySQL, diferentes consultas en MySQL, la sincronización con Maven y la adición de dependencias, y la creación de la clase Conexión. A continuación, se resumen brevemente cada sección:
+-Instalación MySQL: Video que muestra el proceso de instalación de MySQL.
+-Diferentes Querys en MySQL: Dos partes de un video que muestran diferentes consultas en MySQL.
+-Sincronizamos con Maven y agregamos la dependencia: Dos partes de un video que explican cómo sincronizar con Maven y agregar una dependencia.
+-Creamos la Clase Conexión: Dos partes de un video que muestran la creación de la clase Conexión.
 
 ## Clase 12
 
-**La clase se divide en varias secciones que abarcan la creación de la clase entidad Estudiante, el listado de estudiantes con la clase EstudianteDAO, pruebas y solución de errores de conexión, la creación del método buscarEstudiantePorId() en PersonaDAO, pruebas del método buscarEstudiantePorId(), el método agregarEstudiante() con sus pruebas, el método modificarEstudiante() y las pruebas correspondientes. A continuación, se resumen brevemente cada sección:
+-La clase se divide en varias secciones que abarcan la creación de la clase entidad Estudiante, el listado de estudiantes con la clase EstudianteDAO, pruebas y solución de errores de conexión, la creación del método buscarEstudiantePorId() en PersonaDAO, pruebas del método buscarEstudiantePorId(), el método agregarEstudiante() con sus pruebas, el método modificarEstudiante() y las pruebas correspondientes. A continuación, se resumen brevemente cada sección:
 
-**Creación de la Clase entidad Estudiante: Video que muestra la creación de la clase entidad Estudiante. Listado de estudiantes con la Clase EstudianteDAO: Cuatro partes de un video que explican el listado de estudiantes utilizando la clase EstudianteDAO.
+-Creación de la Clase entidad Estudiante: Video que muestra la creación de la clase entidad Estudiante. Listado de estudiantes con la Clase EstudianteDAO: Cuatro partes de un video que explican el listado de estudiantes utilizando la clase EstudianteDAO.
 **Comenzamos con las pruebas del método listarEstudiantes(): Solución de algunos errores de conexión durante las pruebas del método listarEstudiantes(). Creación del método buscarEstudiantePorId() en PersonaDAO: Video que muestra la creación del método buscarEstudiantePorId() en la clase PersonaDAO.
-**Hacemos las pruebas del método buscarEstudiantePorId(): Pruebas del método buscarEstudiantePorId().Método agregarEstudiante(): Dos partes de un video que muestran la implementación del método agregarEstudiante().
-**Comenzamos con las pruebas del Método agregarEstudiante(): Pruebas del método agregarEstudiante() en dos partes. Agregamos el método modificarEstudiante(): Video que muestra la adición del método modificarEstudiante(). Comenzamos con las pruebas del método modificarEstudiante(): Pruebas del método modificarEstudiante().
+-Hacemos las pruebas del método buscarEstudiantePorId(): Pruebas del método buscarEstudiantePorId().Método agregarEstudiante(): Dos partes de un video que muestran la implementación del método agregarEstudiante().
+-Comenzamos con las pruebas del Método agregarEstudiante(): Pruebas del método agregarEstudiante() en dos partes. Agregamos el método modificarEstudiante(): Video que muestra la adición del método modificarEstudiante(). Comenzamos con las pruebas del método modificarEstudiante(): Pruebas del método modificarEstudiante().
 
 
 
